@@ -95,7 +95,7 @@ body{
     font-weight: 400;
 }
 
-.contact-form:hover button{
+.contact-form button:hover{
     background: #5e1212;
 }
 
@@ -588,16 +588,59 @@ body{
 
 /* phones and small tablets */
 @media (max-width: 800px){
-    .contact-me{
+    html{ scroll-padding-top: 90px; }
+
+    .navbar{
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px 1.25rem;
+    }
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 16px;
+        font-size: 14px;
+    }
+
+    .introduction-section{
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        min-height: auto;
+        padding: 48px 1.25rem;
+    }
+    .intro-image img{ width: min(240px, 70vw); }
+    .intro-text{ flex: none; width: 100%; }
+    .intro-text h1{ font-size: clamp(40px, 13vw, 64px); }
+    .intro-skills{ justify-content: center; }
+    .intro-button{ margin: 0 5px 10px; }
+
+    .section-title{ padding: 0 1.25rem; font-size: 26px; }
+    .section-subtitle{ padding: 15px 1.25rem; }
+
+    .about-me{ padding: 48px 1.25rem; }
+    .about-me-text h6{ font-size: 26px; }
+    .about-me-text p{ font-size: 16px; line-height: 1.5; }
+
+    .experience-section{ padding-top: 48px; }
+    .experiences{ width: calc(100% - 2.5rem); }
+    .exp-item{ grid-template-columns: 1fr; margin-bottom: 48px; }
+
+    .project{ padding: 48px 0; }
+    .projects-grid{ padding: 20px 1.25rem 0; gap: 1.25rem; }
+    .project-item{ padding: 1.5rem; }
+
+    .technical-skills{ padding: 48px 1.25rem; }
+    .skills-list{ grid-template-columns: 1fr; }
+    .skills-list dt{ padding: 16px 0 4px; }
+    .skills-list dd{ padding: 0 0 8px; }
+
+    .contact-me-section{ margin-top: 48px; }
+    .contact-me{ padding: 0 1.25rem; }
+    .contact-right{ padding-bottom: 16px; }
+
+    .footer-inner{
         grid-template-columns: 1fr;
-    }
-
-    .contact-left{
-        border-right: none;
-        padding-right: 0;
-    }
-
-    .contact-right{
-        padding: 0 0 80px;
+        padding: 32px 1.25rem;
     }
 }
